@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>port<span>folio</span></h1>
+        <ul>
+            <li><a href="#home">home</a></li>
+            <li><a href="#about">about</a></li>
+            <li><a href="#certificate">certificate</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#contact">contact</a></li>
+        </ul>
+    </div>
+    <div id="home">
+
+    <div class="home-text">
+        <h1>Hi, I'm <span>Murugan</span></h1>
+
+        <h3>MERN FULL STACK DEVELOPER</h3>
+
+        <p>
+            M.Sc. Computer Science (2026 Passout) <br>
+            Passionate about building responsive and scalable web applications using
+            MongoDB, Express.js, React.js, and Node.js.
+        </p>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+
+            <a href="tel:+919626255647" title="Phone">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+
+            <a href="mailto:murugan291732@gmail.com" title="Email">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/murugan-c-88a681296" target="_blank" title="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/Muruganweb" target="_blank" title="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+        </div>
+
+        <!-- Resume Button -->
+        <a href="murugan_Resume_.pdf (1).pdf" download class="resume-btn">
+            <i class="fa-solid fa-download"></i>
+            Download Resume
+        </a>
+
+    </div>
+
+    <div class="home-img">
+        <img src="surya.jpeg" alt="Murugan">
+    </div>
+
+</div>
+    <div id="about">
+        <div class="about-text">
+
+            <h1>ABOUT <span>ME</span></h1>
+            <p>Hello! I'm Murugan, an aspiring MERN Stack Developer and M.Sc. Computer Science student, graduating in 2026 with a CGPA of 7.8. I have completed MERN Stack Full Stack Development training and possess hands-on experience in building responsive and user-friendly web applications using MongoDB, Express.js, React.js, and Node.js.
+                I am passionate about web development and enjoy creating modern, scalable, and efficient applications. Through academic projects and personal projects, I have developed strong skills in frontend and backend development, database management, and problem-solving.
+                I am eager to start my career as a Full Stack Developer, contribute to innovative projects, and continuously learn new technologies to enhance my technical expertise.</p>
+            </div>
+            <div class="about-img">
+                
+                <img src="surya.jpeg" alt="murugan">
+            </div>
+    </div>
+           <div id="certificate">
+        <h1>Certif<span>icates</span></h1>
+
+    <div class="cert-grid">
+        <img src="hackathon.jpeg" onclick="openModal(this.src)">
+        <img src="Screenshot (194).png" onclick="openModal(this.src)">
+        <img src="cyber.png" onclick="openModal(this.src)">
+        <!-- <img src="cert2.jpg" onclick="openModal(this.src)"> -->
+
+    </div>
+</div>
+
+
+<div id="projects">
+    <h1>my proj<span style="color:#ffa500 ;">ect</span></h1>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <img src="expensetracker.png" alt="project">
+            <h3>Expense Tracker</h3>
+            <p>MERN stack based expense management app.</p>
+
+            <div class="buttons">
+                <a href="https://expenser-trackers.netlify.app/">Live Demo</a>
+                <a href="https://github.com/Muruganweb">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="clock.png" alt="project">
+            <h3>E-Commerce Website</h3>
+            <p>React + Node full stack shopping app.</p>
+
+            <div class="buttons">
+                <a href="https://dit-clock.netlify.app/">Live Demo</a>
+                <a href="https://github.com/Muruganweb">GitHub</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img src="advice.png" alt="project">
+            <h3>advice app</h3>
+            <p>React + api.</p>
+
+            <div class="buttons">
+                <a href="https://advice-a.netlify.app/">Live Demo</a>
+                <a href="https://github.com/Muruganweb">GitHub</a>
+            </div>
+        </div>
+        <!-- <div class="project-card">
+            <img src="clock.png" alt="project">
+            <h3>E-Commerce Website</h3>
+            <p>React + Node full stack shopping app.</p>
+
+            <div class="buttons">
+                <a href="https://dit-clock.netlify.app/">Live Demo</a>
+                <a href="https://github.com/Muruganweb">GitHub</a>
+            </div>
+        </div> -->
+
+
+    </div>
+</div>
+
+
+
+<div id="contact">
+    <h1>Contact <span style="color:#ffa500 ;">ME</span></h1>
+
+    <div class="contact-container">
+
+        <!-- Left info -->
+        <div class="contact-info">
+            <h3>Let's Connect 👋</h3>
+            <p> <i class="fa-solid fa-envelope"></i> Email: murugan@gmail.com</p>
+            <p> <i class="fa-solid fa-phone"></i> Phone: +91 98765 43210</p>
+            <p> <i class="fa-solid fa-location-crosshairs"></i> Location: Tamil Nadu, India</p>
+        </div>
+
+        <!-- Right form -->
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</div>
+<button id="topBtn" onclick="scrollToTop()">⬆</button>
+<!-- Modal -->
+<div id="modal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img id="modalImg">
+</div>
+<script>
+function openModal(src){
+    document.getElementById("modal").style.display = "flex";
+    document.getElementById("modalImg").src = src;
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display = "none";
+}
+
+
+// scroll show/hide button
+window.onscroll = function () {
+    let btn = document.getElementById("topBtn");
+
+    if (document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+// scroll to top function
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
